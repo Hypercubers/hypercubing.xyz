@@ -1,21 +1,21 @@
 # Speedsolving
 
-!!! warning "This page is only useful after completing your first solve. See [How do I learn to solve the 3×3×3×3?](/faq.md#how-do-i-learn-to-solve-the-3333).
+!!! warning "This page is only useful after completing your first solve. See [How do I learn to solve the 3×3×3×3?](/faq.md#how-do-i-learn-to-solve-the-3333)."
 
 If you want to get faster, there are a few broad strategies:
 
 - **Do fewer moves**
-  - Practice recognizing more efficient solutions (slow solving)
-  - Use a more efficient method
-  - Use a freer solving order with coarse-grained piece filters
+    - Practice recognizing more efficient solutions (slow solving)
+    - Use a more efficient method
+    - Use a freer solving order with coarse-grained piece filters
 - **Improve recognition**
-  - Practice recognition
-  - Use an easier method
-  - Use a fixed solving order with fine-grained piece filters
+    - Practice recognition
+    - Use an easier method
+    - Use a fixed solving order with fine-grained piece filters
 - **Improve execution**
-  - Practice solving
-  - Use 1 key per twist (default 3^4^ keybinds require 2)
-  - Place keybinds in easier-to-reach places
+    - Practice solving
+    - Use 1 key per twist (default 3^4^ keybinds require 2)
+    - Place keybinds in easier-to-reach places
 
 Currently this page primarily covers 3^4^, but in the future it may include other puzzles.
 
