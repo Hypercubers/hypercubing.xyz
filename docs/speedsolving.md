@@ -1,6 +1,6 @@
 # Speedsolving
 
-!!! warning "This page is only useful after completing your first solve. See [How do I learn to solve the 3×3×3×3?](/faq.md#how-do-i-learn-to-solve-the-3333)."
+!!! warning "This page is only useful after completing your first solve. See [How do I learn to solve the 3×3×3×3?](/faq.md#how-do-i-learn-to-solve-the-3333)"
 
 If you want to get faster, there are a few broad strategies:
 

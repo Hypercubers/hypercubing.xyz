@@ -2,10 +2,7 @@
 
 There are many paths to learn hypercubing. That said, certain puzzles have been identified by the community as good introductions or prerequisites to other puzzles, or are well-known for being _good puzzles_ in one way or another.
 
-If you are wondering "What puzzle should I solve next?" then this page is for you.
-
-!!! quote "Hactar"
-    It's very difficult to understand what's really going on in a physical puzzle without first understanding virtual puzzles. We recommend starting with virtual 3^4^ for the same reason that 3D cubers typically recommend starting with 3×3×3.
+If you are wondering "What puzzle should I solve next?" then this page is for you. Start with the puzzles in the flowchart; if you've solved all of the ones there, then see the lists.
 
 ## Key
 
@@ -65,16 +62,15 @@ flowchart TB
     classDef phys stroke: #a4432f, stroke-width: 6px
 
     subgraph nj3["Other 3D"]
-        megaminx(Megaminx):::dim3
         pyraminx(Pyraminx):::dim3
+        megaminx(Megaminx):::dim3
         fto(FTO):::dim3
         ft_prisms("<b>FT Prisms</b><br/>{5}×{}<br/>{6}×{}"):::dim3
     end
     33(3×3×3):::dim3 --> nj3
 
     subgraph plat4d["Other 4D"]
-        megaminx --> 120cell("120-Cell"):::dim4
-        pyraminx --> 4simplices(4-Simplices):::dim4
+        pyraminx --> 4simplex(4-Simplex A/B/C/D):::dim4
         fto --> fto4d("16-Cell<br/>24-Cell"):::dim4
         ft_prisms --> duoprisms("<b>FT Duoprisms</b><br/>{5}×{5}<br/>{6}×{5}<br/>{6}×{6}"):::dim4
     end
@@ -94,6 +90,7 @@ flowchart TB
 - Mixup Cube
 - Skewb
 - {4}×{4}
+- 120-Cell
 
 #### Intermediate
 
@@ -141,7 +138,9 @@ flowchart TB
 
 ## Jumbling puzzles
 
-Start with Astroid Attack. \[sic] These puzzles are all available in [pCubes](https://twistypuzzles.com/forum/viewtopic.php?t=27054).
+These puzzles are all available in [pCubes](https://twistypuzzles.com/forum/viewtopic.php?t=27054).
+
+Start with Astroid Attack \[sic].
 
 ### Community favorites
 
@@ -164,21 +163,22 @@ Most of these puzzles are available in [circleguy](https://hypercubing.xyz/circl
 
 ### Easy
 
-- [Sphenic Biaxe](https://hypercubers.github.io/sphenic-biaxe/), various combinations
+- [Sphenic Biaxe](https://hypercubing.xyz/sphenic-biaxe/), various combinations
 - Triangle (3 Circles)
 - Sphenic Triaxe Oriented (3 Circles)
 - Ring (6 Circles)
+- Pleione 77 (2 Circles → Pleione-Like)
 
 ### Intermediate
 
-- Stars
-- Pleione (77)
+- Stars (2 Circles → Pentagons)
 
 ### Hard
 
-- Arecibo (2 Circles → Triangles)
+- Sirius (2 Circles → Hexagons)
 - Geranium (5 Circles)
 
-## Unsolved
+## Extreme
 
-- Sirius (2 Circles → Hexagons)
+- Arecibo (2 Circles → Triangles)
+- Squares (2 Circles → Squares)
