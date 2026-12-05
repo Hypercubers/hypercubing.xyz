@@ -1,122 +1,181 @@
 # Progression
 
-This is an outline of how to make your way through the world of hypercubing. Learning puzzles in another order could lead to confusion or an incomplete understanding in the long run.
+There are many paths to learn hypercubing. That said, certain puzzles have been identified by the community as good introductions or prerequisites to other puzzles, or are well-known for being _good puzzles_ in one way or another.
+
+If you are wondering "What puzzle should I solve next?" then this page is for you.
 
 !!! quote "Hactar"
-    It's very difficult to understand what's really going on in a physical puzzle without first understanding virtual puzzles. We recommend starting with virtual 3^4 for the same reason that 3D cubers typically recommend starting with 3×3×3.
+    It's very difficult to understand what's really going on in a physical puzzle without first understanding virtual puzzles. We recommend starting with virtual 3^4^ for the same reason that 3D cubers typically recommend starting with 3×3×3.
 
-## Getting Started
-
-Completely new to twisty puzzles? Never solved a Rubik's Cube? Here's where to start:
-
-[K-Card Game](https://masonhorne.github.io/k-Card-Game/) is a basic piece cycling puzzle using cards. Can you rearrange them into the correct order? After completing it a few times, try and lower your movecount to reach the optimal solution. Also notice how you're always just swapping 2 cards, and you need to do cycles of swaps to rearrange them correctly.
-
-[Loopover](https://loopover.xyz/) is similar to sliding puzzles (such as the infamous 15-puzzle) but there's no missing tile and the board loops over (hence the name). It might look overwhelming, but it's actually recommended to start with a 5x5 size board. After solving that puzzle, try a 4x4 board, and discover the differences between odd and even size boards.
-
-Now on to actual twisty puzzles. You only have 1 chance to try and solve a Rubik's Cube by yourself with no tutorial. Definitely give that a shot first if you're brave enough. Otherwise, look up some tutorials and try and get beginners 3D intuition manipulating the cube. If you don't yet own a Rubik's Cube, you can play with this interactive widget below, but it's very much recommended to get a physical puzzle and feel the geometry of it.
-
-<center>
-<div style="width:200px; height:219px">
-    <script>AnimCube3("config=../../assets/animcube/AnimCube3.txt")</script>   
-</div>
-</center>
-
-## N×N×N×N's
-
-First, make sure you know how to solve a 3×3×3 Rubik's Cube. At the very minimum, knowing a beginner's method is enough, but knowing more advanced methods or  techniques, such as blockbuilding or intuitive F2L, could make getting into hypercubing easier. In addition, you should have at least a basic understanding of 4-dimensional space. You can browse our [introduction](/intro-4d.md), or watch some of the hypercubing [playlists](/videos.md).
+## Key
 
 ```mermaid
-flowchart LR
-    A[3×3×3]
-    B[3×3×3×3]
-    C[2×2×2×2]
-    D[4×4×4×4]
-    E[5×5×5×5+]
-    F[Physical 2×2×2×2]
-    G[Virtual Physical 3×3×3×3]
-    A --> B
-    B --> C
-    B --> D
-    C --> F
-    D --> E
-    F --> G
+flowchart TB
+    classDef default stroke: #9E9E9E, fill: #ff770000, stroke-width: 2px
+    classDef dim2 stroke: #B8860B, stroke-width: 6px
+    classDef dim3 stroke: #278a40, stroke-width: 6px
+    classDef dim4 stroke: #ab47bd, stroke-width: 6px
+    classDef dim5 stroke: #00427f, stroke-width: 6px
+    classDef phys stroke: #a4432f, stroke-width: 6px
+
+    2d(2D):::dim2
+    3d(3D):::dim3
+    4d(4D):::dim4
+    5d(5D):::dim5
+    phys(Physical 4D):::phys
 ```
 
-## Other 4D Puzzles
+Difficulties are relative. Do not be discouraged if puzzles labeled "easy" here are difficult at first. These puzzles have been selected because they each teach something new, and learning new ways of thinking is _always_ challenging.
 
-There are many types of 4D puzzles, not just the hypercubes. These include hypercuboids, duoprisms, reqular 4D polytopes, and more. These puzzles require much more knowledge than just the 3×3×3. You'll need to know how to solve 3D cuboids, and generally be able to figure out new puzzles using [commutators](/techniques/commutators.md).
+## Cubes and hypercubes
+
+If you don't know how to solve a 3×3×3 or 3×3×3×3, see the [FAQ](/faq.md#how-do-i-learn-to-solve-the-3333) first.
 
 ```mermaid
-flowchart LR
-    Hypercuboids --> Duoprisms --> Polytopes
+flowchart TB
+    classDef default stroke: #9E9E9E, fill: #ff770000, stroke-width: 2px
+    classDef dim2 stroke: #B8860B, stroke-width: 6px
+    classDef dim3 stroke: #278a40, stroke-width: 6px
+    classDef dim4 stroke: #ab47bd, stroke-width: 6px
+    classDef dim5 stroke: #00427f, stroke-width: 6px
+    classDef phys stroke: #a4432f, stroke-width: 6px
 
-    subgraph Polytopes
-    direction LR
-    Q[5-cell]
-    R[16-cell]
-    S[24-cell]
-    T[120-cell]
-    U[600-cell]
-    end
+    start((Start))
+    --> 33(3×3×3):::dim3
+    --> 43(4×4×4+):::dim3
+    33 --> 23(2×2×2):::dim3
 
-    subgraph Duoprisms
-    direction LR
-    Z["{5}×{4}"]
-    Y["{5}×{3}"]
-    X["{5}×{5}"]
-    end
-
-    subgraph Hypercuboids
-    direction LR
-    D[1×3×3×3]
-    E[2×3×3×3]
-    F[2×2×2×3]
-    G[2×2×3×3]
-    end
+    33 --> 34(3×3×3×3):::dim4
+    34 & 43 ---> 44(4×4×4×4+):::dim4
+    34 --> 24(2×2×2×2):::dim4
+    24 --> phys24(Physical 2×2×2×2):::phys
+    phys24 & 34 --> phys34(Physical 3×3×3×3):::phys
+    34 --> 5D(5D+):::dim5
 ```
 
-## Non-Euclidean Puzzles
-
-[MagicTile](http://roice3.org/magictile/) features a bunch of puzzles where the dimensions behave differently. Our normal dimensions are called Euclidean, whereas you can build virtual puzzles using [Non-Euclidean geometry](https://en.wikipedia.org/wiki/Non-Euclidean_geometry). [Magic Hyperbolic Tile {6,3,3}](https://superliminal.com/andrey/mht633/) is a program for a puzzle in 3D hyperbolic space.
+## Other shapes
 
 ```mermaid
-flowchart LR
-    A[Torus Rubik]
-    B[Klein Bottle Rubik]
-    C[Hyperbolic Rubik]
-    E[Hemi-Megaminx]
-    D[Other]
-    A --> B
-    A --> C
-    B --> E --> D
+flowchart TB
+    classDef default stroke: #9E9E9E, fill: #ff770000, stroke-width: 2px
+    classDef dim2 stroke: #B8860B, stroke-width: 6px
+    classDef dim3 stroke: #278a40, stroke-width: 6px
+    classDef dim4 stroke: #ab47bd, stroke-width: 6px
+    classDef dim5 stroke: #00427f, stroke-width: 6px
+    classDef phys stroke: #a4432f, stroke-width: 6px
+
+    subgraph nj3["Other 3D"]
+        megaminx(Megaminx):::dim3
+        pyraminx(Pyraminx):::dim3
+        fto(FTO):::dim3
+        ft_prisms("<b>FT Prisms</b><br/>{5}×{}<br/>{6}×{}"):::dim3
+    end
+    33(3×3×3):::dim3 --> nj3
+
+    subgraph plat4d["Other 4D"]
+        megaminx --> 120cell("120-Cell"):::dim4
+        pyraminx --> 4simplices(4-Simplices):::dim4
+        fto --> fto4d("16-Cell<br/>24-Cell"):::dim4
+        ft_prisms --> duoprisms("<b>FT Duoprisms</b><br/>{5}×{5}<br/>{6}×{5}<br/>{6}×{6}"):::dim4
+    end
+    33 --> 34(3×3×3×3):::dim4 --> plat4d
+
+    %% rank constraint only: no visible edge
+    nj3 ~~~ plat4d
 ```
 
-## 5D+ puzzles
+### Community favorites
 
-Jumping to 5D puzzles after solving your first 4D puzzle may seem intimidating. Once you've become familiar with 4D puzzles, making the jump is basically the same as going from 3D to 4D. Start with the 3^5^ and other N^5^ sizes. Then you might want to try some of the 5D hypercuboids or other 5D puzzles in [MPU](/software/magicpuzzleultimate.md). After that you might want to explore even higher dimensions.
+#### Easy
+
+- Reflecube (mirror & twist)
+- 3×3×3×1
+- Pyraminx Crystal
+- Mixup Cube
+- Skewb
+- {4}×{4}
+
+#### Intermediate
+
+- Other FT Dodecahedra: Starminx, Megaminx Crystal, Pentultimate
+
+#### Hard
+
+- Complex 3×3×3
+- Laminated Megaminx
+
+## Tilings
+
+Most of these puzzles are available in [MagicTile](https://roice3.org/magictile/).
 
 ```mermaid
-flowchart TD
-    subgraph 5D
-    direction LR
-    B["3⁵"]
-    C["2⁵"]
-    D["4⁵"]
-    F[5D simplex]
-    B --> C --> D
-    F
-    end
-    subgraph 6D
-    direction LR
-    G["3⁶"]
-    H["Other n⁶"]
-    G --> H
-    end
-    subgraph 7D
-    direction LR
-    V["3⁷"]
-    Q["Other n⁷"]
-    V --> Q
-    end
-    5D --> 6D --> 7D
+flowchart TB
+    classDef default stroke: #9E9E9E, fill: #ff770000, stroke-width: 2px
+    classDef dim2 stroke: #B8860B, stroke-width: 6px
+    classDef dim3 stroke: #278a40, stroke-width: 6px
+    classDef dim4 stroke: #ab47bd, stroke-width: 6px
+    classDef dim5 stroke: #00427f, stroke-width: 6px
+    classDef phys stroke: #a4432f, stroke-width: 6px
+
+    33mt("3×3×3<br/>(tiling view)"):::dim2
+    33mt --> kq(Canon-Cut Klein Quartic):::dim2
+    33mt --> torus(Torus Rubik):::dim2
+    33mt --> klein(Klein Bottle Rubik):::dim2
+    klein --> hemimegaminx(Hemimegaminx):::dim2
 ```
+
+### Community favorites
+
+#### Easy
+
+- [Loopover](https://loopover.xyz/)
+
+#### Intermediate
+
+- FT Square Tiling (Euclidean → Torus → {4,4} 9-Color → Face Twisting → F0.33:0:1)
+- Systolic Classic (Hyperbolic → Klein Quartic → {7,3} -> Systolic Classic)
+
+#### Hard
+
+- [Complex Loopover](https://milojacquet.com/loopover/complex)
+
+## Jumbling puzzles
+
+Start with Astroid Attack.
+
+### Community favorites
+
+#### Easy
+
+- Fenzy series
+
+#### Intermediate
+
+- Curvy Copter / Helicopter Cube
+
+#### Hard
+
+- Bagua Cube
+- Twins Skewb
+
+## Circle puzzles
+
+Most of these puzzles are available in [circleguy](https://hypercubing.xyz/circleguy/).
+
+### Easy
+
+- [Sphenic Biaxe](https://hypercubers.github.io/sphenic-biaxe/), various combinations
+- Triangle (3 Circles)
+- Sphenic Triaxe Oriented (3 Circles)
+- Ring (6 Circles)
+
+### Intermediate
+
+- Stars
+- Pleione (77)
+
+### Hard
+
+- Arecibo (2 Circles → Triangles)
+- Sirius (2 Circles → Hexagons)
+- Geranium (5 Circles)
