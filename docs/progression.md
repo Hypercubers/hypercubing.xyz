@@ -141,7 +141,7 @@ flowchart TB
 
 ## Jumbling puzzles
 
-Start with Astroid Attack.
+Start with Astroid Attack. \[sic] These puzzles are all available in [pCubes](https://twistypuzzles.com/forum/viewtopic.php?t=27054).
 
 ### Community favorites
 
@@ -177,5 +177,8 @@ Most of these puzzles are available in [circleguy](https://hypercubing.xyz/circl
 ### Hard
 
 - Arecibo (2 Circles → Triangles)
-- Sirius (2 Circles → Hexagons)
 - Geranium (5 Circles)
+
+## Unsolved
+
+- Sirius (2 Circles → Hexagons)

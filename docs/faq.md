@@ -222,6 +222,8 @@ See [Hyperspeedcube - Troubleshooting](/software/hyperspeedcube.md#troubleshooti
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/LAYXy5mh3FI?si=eYL7jVnbXy_oU8Ir" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+Alternatively, you can use [Milo Jacquet's HSC filters generator](https://milojacquet.com/hscfilter) or [Josie Elliston's HSC filters generator](https://github.com/JosieElliston/hsc1_filter_tools).
+
 ### Why does Hyperspeedcube drop my keystrokes?
 
 If you are pressing multiple keys at once, your keyboard may not detect subsequent ones. This is called "keyboard ghosting" and it is a limitation found in the hardware of many computers keyboards. Microsoft has an [excellent post explaining why it happens](https://www.microsoft.com/applied-sciences/projects/anti-ghosting), and an [interactive test](https://www.microsoft.com/applied-sciences/projects/anti-ghosting-demo) you can use to see if that's your issue.
@@ -272,9 +274,9 @@ Since then, we've added so much puzzles and so many categories (filters, macros,
 
 For any new puzzle (especially 3^4^) I recommend the following:
 
-1. Become comfortable with the default mouse controls for the puzzle. Mouse controls typically correspond directly to the notation we use and are easier to learn than keybinds. Until you are confident with mouse controls, I do not recommend trying to speedsolve a puzzle.
+1. Become comfortable with the default mouse controls for the puzzle. Mouse controls typically correspond directly to the notation we use and are easier to learn than keybinds. Until you are confident with mouse controls, I do not recommend trying to learn keybinds.
 2. Become comfortable with the default keyboard controls for the puzzle, if they exist. These are generally designed to be easy to learn, and will be faster than mouse controls. The default keybinds in Hyperspeedcube are updated over time with user feedback to make them easier to learn.
-3. _Only once you are confident solving with the default mouse and keyboard controls,_ I recommend designing your own keybinds that prioritize speed. In particular, try to bind common moves to single keys, and use different keybind sets for different stages of the solve. For example, I (Hactar) use three keybind sets when solving 3^4^: the defaults (for 4-cross), a set that provides single keys for `<I*, R*, UF*, DF*, FU*, BU*>` that I use for most of the solve, and an RKT set that provides single keys for RKT moves and [cancels](/techniques/rkt.md#cancels).
+3. _Only once you are confident solving with the default mouse and keyboard controls,_ see [Speedsolving](/speedsolving.md).
 
 Experienced hypercubers may disregard this advice, particular in 5D+.
 
