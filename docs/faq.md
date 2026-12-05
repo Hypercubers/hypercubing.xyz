@@ -25,7 +25,7 @@ hide: [navigation, toc]
     - [Is it always possible to solve a 1-move scramble in one move?](#is-it-always-possible-to-solve-a-1-move-scramble-in-one-move)
     - [I can't solve a 4-move scramble!](#i-cant-solve-a-4-move-scramble)
     - [What methods exist for the 3×3×3×3?](#what-methods-exist-for-the-3333)
-    - [Why not start with the physical 2×2×2×2?](#why-not-start-with-the-physical-2222)
+    - [Why not start with physical 4D puzzles?](#why-not-start-with-physical-4d-puzzles)
     - [Why not start with the virtual 2×2×2×2?](#why-not-start-with-the-virtual-2222)
     - [What is God's number for \[puzzle\]?](#what-is-gods-number-for-puzzle)
 - [Physical puzzles](#physical-puzzles)
@@ -35,6 +35,7 @@ hide: [navigation, toc]
     - [Can I download 3D files for the physical 2×2×2×2?](#can-i-download-3d-files-for-the-physical-2222)
     - [What physical 4D puzzles have been built?](#what-physical-4d-puzzles-have-been-built)
     - [What physical 4D puzzles are possible?](#what-physical-4d-puzzles-are-possible)
+    - [I made a new physical puzzle! What 4D puzzle does it correspond to?](#i-made-a-new-physical-puzzle-what-4d-puzzle-does-it-correspond-to)
 - [Hyperspeedcube](#hyperspeedcube)
     - [Does Hyperspeedcube run on my OS?](#does-hyperspeedcube-run-on-my-os)
     - [I get an error when I try to run Hyperspeedcube](#i-get-an-error-when-i-try-to-run-hyperspeedcube)
@@ -144,9 +145,9 @@ Many 3D methods can just be scaled up and used on the 4D cube. Some notable meth
 
 As of 2024, 3-Block is the most popular speedsolving method and what's used in the world record, but CFOP is also competitive.
 
-### Why not start with the physical 2×2×2×2?
+### Why not start with physical 4D puzzles?
 
-You will _never_ understand physical puzzles before understanding virtual puzzles. Computer simulations are the most direct way to experience 4D puzzles, and it's what all physical puzzles are emulating. It's effectively impossible to develop new physical puzzles without first understanding the equivalent virtual puzzles.
+It's very difficult to understand what's really going on in a physical puzzle without first understanding virtual puzzles. Physical puzzles are more constrained in how they represent puzzles than the virtual versions, which are more faithful representations. Computer simulations are the most direct way to experience 4D puzzles, and it's what all physical puzzles are trying their best to emulate.
 
 !!! quote "Grant Staten"
 
@@ -203,6 +204,14 @@ See [Physical Puzzles](/puzzles/physical/index.md) for a comprehensive list.
 ### What physical 4D puzzles are possible?
 
 While it's always possible to just arrange the stickers on a table, the real challenge is in finding a design that is piece-based instead of sticker-based and fits in a compact shape that isn't too horrendous to turn. This requires some out-of-the-box thinking and, in extreme cases, application of group theory. We currently have several renderings for physical puzzles that haven't been built in real life yet; see the [Physical Puzzles](/puzzles/physical/index.md) page for an incomplete list.
+
+### I made a new physical puzzle! What 4D puzzle does it correspond to?
+
+Almost certainly: none.
+
+All[^all-phys-designs] of the existing physical puzzle designs were developed by _starting_ from understanding of a true 4D puzzle (via interacting with it in computer software) and then carefully designing a physical puzzle that emulates it. It is effectively impossible to develop new physical puzzles without first understanding the equivalent virtual puzzles.
+
+[^all-phys-designs]: There is one known nontrivial exception: the [O2 Cube](https://twistypuzzles.com/app/museum/museum_showitem.php?pkey=7840), which is equivalent to a 1×1×1×2 cuboid.
 
 ## Hyperspeedcube
 
