@@ -20,6 +20,7 @@ hide: [navigation, toc]
     - [How do I start hypercubing?](#how-do-i-start-hypercubing)
 - [Virtual puzzles](#virtual-puzzles)
     - [What program should I download?](#what-program-should-i-download)
+    - [Where can I find solving tutorials?](#where-can-i-find-solving-tutorials)
     - [How do I learn to solve the 3×3×3×3?](#how-do-i-learn-to-solve-the-3333)
     - [Is it always possible to solve a 1-move scramble in one move?](#is-it-always-possible-to-solve-a-1-move-scramble-in-one-move)
     - [I can't solve a 4-move scramble!](#i-cant-solve-a-4-move-scramble)
@@ -53,7 +54,7 @@ hide: [navigation, toc]
     - [What keybinds should I use for hypercubing?](#what-keybinds-should-i-use-for-hypercubing)
     - [I don't know full OLL/PLL/ZBLL/etc. Can I still get fast at 4D?](#i-dont-know-full-ollpllzblletc-can-i-still-get-fast-at-4d)
     - [What 4D algorithms are there?](#what-4d-algorithms-are-there)
-    - [4D Sexy Move](#4d-sexy-move)
+    - [Is there a 4D equivalent to the sexy move?](#is-there-a-4d-equivalent-to-the-sexy-move)
     - [How can I get faster at solving 3×3×3×3?](#how-can-i-get-faster-at-solving-3333)
     - [How could the 3×3×3×3 record be improved?](#how-could-the-3333-record-be-improved)
 - [Does this puzzle exist?](#does-this-puzzle-exist)
@@ -84,7 +85,7 @@ Our eyes see only a 2D projection of the 3D world, and we're able to reconstruct
 
 Before the Google Group or Discord server, there was a Yahoo Groups mailing list. Those messages are [archived here](https://archive.hypercubing.xyz/).
 
-### How do I start hypercubing? 
+### How do I start hypercubing?
 
 We recommend starting by [figuring out how to solve the 3×3×3×3](#how-do-i-learn-to-solve-the-3333). This will build lots of core concepts useful for understanding and solving other puzzles.
 
@@ -96,6 +97,15 @@ If you don't yet know how to solve a 3D Rubik's cube, we recommend starting with
 
 For getting started, we recommend [Hyperspeedcube](https://hypercubing.xyz/software/hyperspeedcube/). See the [software](/software/index.md) page for a list of hypercubing software and feature comparisons.
 
+### Where can I find solving tutorials?
+
+There aren't many tutorials for solving 4D+ puzzles, and we generally recommend that you try to figure out puzzles yourself without a tutorial.
+
+Using a tutorial teaches you how to solve one puzzle, but figuring out a puzzle on your own (even partially!) builds _general puzzle-solving skills_ that transfer to other puzzles. If you've spent some time trying to solve 3×3×3×3 and don't know where to start:
+
+1. Watch Mathologer's video [A Simple Trick to Design Your Own Solutions for Rubik's Cubes](https://www.youtube.com/watch?v=-NL76uQOpI0). It presents one technique ([commutators](https://hypercubing.xyz/techniques/commutators/)); we are working on making resources for [other solving techniques](https://hypercubing.xyz/techniques/).
+2. If you already know how to solve a 3×3×3, dissect everything you know about that method. Experiment with it. Play with it. Try to solve the puzzle in a different order, or using your own algorithms. Learn other methods to solve the puzzle.
+
 ### How do I learn to solve the 3×3×3×3?
 
 We _highly_ recommend that you figure out how to solve the 3^4^ on your own. It's a fantastic puzzle and you'll learn a lot!
@@ -106,11 +116,13 @@ We _highly_ recommend that you figure out how to solve the 3^4^ on your own. It'
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/drrTFs11sYQ?si=SC-PcLc7OWK0CR4v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Once you feel comfortable solving 3^3^ from a full scramble and 3^4^ from a 1-move scramble, you know everything you need to do a full solve. If you get stuck, you can ask for help on the [Hypercubers Discord server].
+If you can solve the 3×3×3 using methods that you could have developed yourself (e.g., intuitive commutators, algorithms you fully understand, etc.), then you are ready to solve the 3×3×3×3.
+
+It is a very common experience to first encounter the 3×3×3×3 before you're ready for it, and then come back years later to find that it suddenly seems doable.
 
 ### Is it always possible to solve a 1-move scramble in one move?
 
-Well yes, but actually no. 
+Well yes, but actually no.
 
 It is always possible to solve in one twist, but that twist may require multiple clicks or holding down number keys to select inner layers. Don't worry about solving 1-move scrambles with one click, as long as you can solve them **confidently**. You want to be able to look at a 1-move scramble and immediately know exactly what to do to solve it, even if it takes multiple clicks.
 
@@ -254,9 +266,9 @@ See the [leaderboards](https://lb.hypercubing.xyz/). To get on the leaderboard, 
 
 Speedrun.com does not allow "generic Rubik's Cube simulators." We applied and were rejected.
 
-Since then, we've added so much puzzles and so many categories (filters, macros, etc) that the UI on speedrun.com would be unwieldy anyway, and a custom leaderboard enables automatic verification which is essential for lowering the workload on our moderation team.
+Since then, we've added so much puzzles and so many categories (filters, macros, etc) that the UI on speedrun.com would be unwieldy anyway, and a custom leaderboard enables automatic verification, which is essential for lowering the workload on our moderation team.
 
-### What keybinds should I use for hypercubing? 
+### What keybinds should I use for hypercubing?
 
 For any new puzzle (especially 3^4^) I recommend the following:
 
@@ -265,6 +277,15 @@ For any new puzzle (especially 3^4^) I recommend the following:
 3. _Only once you are confident solving with the default mouse and keyboard controls,_ I recommend designing your own keybinds that prioritize speed. In particular, try to bind common moves to single keys, and use different keybind sets for different stages of the solve. For example, I (Hactar) use three keybind sets when solving 3^4^: the defaults (for 4-cross), a set that provides single keys for `<I*, R*, UF*, DF*, FU*, BU*>` that I use for most of the solve, and an RKT set that provides single keys for RKT moves and [cancels](/techniques/rkt.md#cancels).
 
 Experienced hypercubers may disregard this advice, particular in 5D+.
+
+### Where can I find filters/keybinds for speedsolving?
+
+If you're solving for the first time, we recommend:
+
+- Use mouse controls. If you _really_ prefer using the keyboard, use the default keyboard controls (see **Help → Keybinds Reference** in Hyperspeedcube).
+- Make your own filters as you go. See [How do I use keybinds in Hyperspeedcube?](#how-do-i-use-keybinds-in-hyperspeedcube) and [How do I use piece filters in Hyperspeedcube?](#how-do-i-use-piece-filters-in-hyperspeedcube).
+
+If you already have some 4D speedsolving experience, you can find filters used by others on the relevant [method pages](/methods/index.md). We're working on features that would allow downloading the filters and keybind settings from any speedsolve on the leaderboards, but (at time of writing) this isn't done yet; in the meantime, look at the keybinds reference in top speedsolves. Generally, do what feels right for your hands and your solving style. See [How can I get faster at solving 3×3×3×3?](#how-can-i-get-faster-at-solving-3333) for concrete suggestions.
 
 ### I don't know full OLL/PLL/ZBLL/etc. Can I still get fast at 4D?
 
@@ -285,9 +306,11 @@ Absolutely! Most 4D speed methods are highly intuitive, and world-record times o
 
 There's so many cases for each step of the solve that creating a complete algorithm set is basically impossible, and there's so many options for moves that algorithm explorers are infeasible. Almost every algorithm we have is based on an algorithm from 3D, and the only search program we have is a sort of optimizer for one very specific kind of algorithm derived from 3D.
 
-### 4D Sexy Move
+### Is there a 4D equivalent to the sexy move?
 
-In 2022, Rowan made a 3^4^ [Beginner's Method Tutorial video](https://www.youtube.com/watch?v=h4n_QdZGXf8). In an attempt to make it as simple to learn as possible, he taught a "4D Sexy Move" as an algorithm, when in reality it was an application of a technique called [RKT](https://hypercubing.xyz/techniques/rkt/). This lead to a lot of people having limited understanding of the puzzle and why certain things worked. Some people joined the discord server and talked about the 4D Sexy Move like it was some magical algorithm, when it was actually just a certain thing you can do with a general technique that can do more than a single algorithm.
+In 3D, `R U R' U'` is called the "sexy move" (because it has order 6). It has various applications, particularly isolating and/or orienting corners (for constructing permutation and orientation [commutators](/techniques/commutators.md) respectively). In general, there is no "4D sexy move" (or "5D sexy move," etc.); however, there _are_ sequences of moves in 4D that have similar functions, including a 6-move [RKT cancel](/techniques/rkt.md#cancels) constructed from `R U R' U'`. This is sometimes called a "4D sexy move" or, more often, "RKT sexy" as shorthand.
+
+There are similar situations for `R' F R F'` ("sledgehammer"), `R U R' U R U2' R'` ("sune"), etc.
 
 ### How can I get faster at solving 3×3×3×3?
 
