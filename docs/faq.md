@@ -170,7 +170,7 @@ Physical puzzles are more constrained in how they represent puzzles than the vir
 While you _can_ start with 2^4^, consensus in the community is that it is much better to start with 3^4^ for a few reasons:
 
 - 2^4^ contains only corner pieces, which are the most difficult piece type to manipulate. 3^4^ has a smoother difficulty curve, from ridges (2-color) to edges (3-color) to corners (4-color).
-- It is easier to become disoriented while solving 2^4^ because half of the puzzle turns at once, so most solving strategies require scrambling at least 3/4 of the puzzle.
+- 2^4^ can be disorienting because half the puzzle turns at once. Any solving strategy necessarily moves at least 12 of the 16 pieces, leaving very few pieces left to provide a fixed frame of reference and distinguish it from the pieces that have been intentionally broken off. Some folks find this challenging even after solving 3^4^.
 - Strategies developed to solve 3^4^ will always work on 2^4^, but strategies developed on 2^4^ are unlikely to help with 3^4^.
 
 !!! quote "Sergej Volkov"
