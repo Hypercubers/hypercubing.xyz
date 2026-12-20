@@ -147,7 +147,9 @@ As of 2024, 3-Block is the most popular speedsolving method and what's used in t
 
 ### Why not start with physical 4D puzzles?
 
-It's very difficult to understand what's really going on in a physical puzzle without first understanding virtual puzzles. Physical puzzles are more constrained in how they represent puzzles than the virtual versions, which are more faithful representations. Computer simulations are the most direct way to experience 4D puzzles, and it's what all physical puzzles are trying their best to emulate.
+We have found consistently that solving physical 4D puzzles without solving virtual puzzles own does not build understanding of 4D puzzles.
+
+Physical puzzles are more constrained in how they represent puzzles than the virtual versions, which are more faithful representations. Computer simulations are the most direct way to experience 4D puzzles, and it's what all physical puzzles are trying their best to emulate.
 
 !!! quote "Grant Staten"
 
@@ -165,7 +167,11 @@ It's very difficult to understand what's really going on in a physical puzzle wi
 
 ### Why not start with the virtual 2×2×2×2?
 
-The 2^4^ is particularly disorienting for beginners because half of the puzzle turns at once. As a result, while the 2^4^ strategy is technically simpler, it's actually more challenging to wrap your head around, especially when you're new to 4D puzzles. Just like how the 3^3^ is a better starting puzzle in 3D, you can learn lots of important concepts from the 3^4^ that will help you with other 4D puzzles.
+While you _can_ start with 2^4^, consensus in the community is that it is much better to start with 3^4^ for a few reasons:
+
+- 2^4^ contains only corner pieces, which are the most difficult piece type to manipulate. 3^4^ has a smoother difficulty curve, from ridges (2-color) to edges (3-color) to corners (4-color).
+- It is easier to become disoriented while solving 2^4^ because half of the puzzle turns at once, so most solving strategies require scrambling at least 3/4 of the puzzle.
+- Strategies developed to solve 3^4^ will always work on 2^4^, but strategies developed on 2^4^ are unlikely to help with 3^4^.
 
 !!! quote "Sergej Volkov"
 
