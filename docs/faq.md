@@ -28,6 +28,7 @@ hide: [navigation, toc]
     - [Why not start with physical 4D puzzles?](#why-not-start-with-physical-4d-puzzles)
     - [Why not start with the virtual 2×2×2×2?](#why-not-start-with-the-virtual-2222)
     - [What is God's number for \[puzzle\]?](#what-is-gods-number-for-puzzle)
+    - [Why do we use "In" and "Out" for the 4th dimension?](#why-do-we-use-in-and-out-for-the-4th-dimension)
 - [Physical puzzles](#physical-puzzles)
     - [What is a physical 4D puzzle?](#what-is-a-physical-4d-puzzle)
     - [How can I buy a physical 2×2×2×2?](#how-can-i-buy-a-physical-2222)
@@ -180,6 +181,26 @@ While you _can_ start with 2^4^, consensus in the community is that it is much b
 ### What is God's number for \[puzzle\]?
 
 See [God's Number](/theory/gods-number.md).
+
+### Why do we use "In" and "Out" for the 4th dimension?
+
+The simple answer: it's easier to remember which cell is which by calling them "in" and "out" than calling them "ana" and "kata," as is common in other 4D circles. (Or even "top" and "kata," which was the standard for some time and birthed the name [RKT](/techniques/rkt.md), describing the generating set $\langle RK, T\ast \rangle$.) We have found that any brief confusion about the fact that "in" does not actually represent the core of the puzzle is easily resolved and pales in comparison to the lasting confusion about which cell is "ana" and which cell is "kata."
+
+More broadly, using "in" and "out" reflects a general pattern of using notation as an ad-hoc communication tool that reflects the projection being used, rather than a one-size-fits-all standard based on the dimension of the space. For the standard n^4^ projection and physical 2^4^, "in" and "out" are easy to understand. For a Flat Hypercube-style projection, we may label the eight cells "big right," "big left," "big up," "big down," "small right", "small left," "small up," and "small down."
+
+<figure markdown="span">
+  ![3^4 in Flat Hypercube](https://assets.hypercubing.xyz/img/virt/flat-hypercube.png){width="50%"}
+  <figcaption>3^4 in Flat Hypercube</figcaption>
+</figure>
+
+When using MC7D, the terms "funny left" and "funny right" are common for the 5th axis.
+
+<figure markdown="span">
+  ![3^5 in MC7D](https://assets.hypercubing.xyz/img/virt/MC7D_33333.png){width="50%"}
+  <figcaption>3^5 in MC7D</figcaption>
+</figure>
+
+Notation is a tool for communication, and standardization is important only insofar as it improves communication.
 
 ## Physical puzzles
 
