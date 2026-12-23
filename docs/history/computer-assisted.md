@@ -145,7 +145,7 @@ On 2026-10-26, Nan Ma posted the first ever solution to the full non-[simplified
 
 [^mcnds-2006]: The source code and web page both have a last-modified date of June 8, 2006. It's possible the program was written earlier.
 
-As far as we know, MagicCubeNdSolve is the first computer program to automatically solve a 4D+ twisty puzzle, and as of 2026 it is the only computer program capable of generating a complete solution to a 4D+ twisty puzzle other than 2^4^.
+As far as we know, MagicCubeNdSolve is the first computer program to automatically solve a 4D+ twisty puzzle.
 
 ??? example
     Sample input, generated using Flat Hypercube:
