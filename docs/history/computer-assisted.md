@@ -30,11 +30,13 @@ Other contributions (e.g., algorithmic and solving-method innovations) are noted
 | 2021-07-30 | [188 STM (194 MC4DTM)][doan-34-2] | Charles Doan, Herbert Kociemba[^kociemba]               |
 | 2025-09-24 | [125 STM][farkas-34-1]            | Andrew Farkas, Luna Harran, Herbert Kociemba[^kociemba] |
 | 2025-09-24 | [122 STM][farkas-34-2]            | Andrew Farkas, Luna Harran, Herbert Kociemba[^kociemba] |
+| 2026-12-25 | [80 BTM][reilly-34-1]             | Michael Reilly (LLM assisted)                           |
 
 [doan-34-1]: https://assets.hypercubing.xyz/solves/3x3x3x3/[3^4]_ShortAttempt11.log
 [doan-34-2]: https://assets.hypercubing.xyz/solves/3x3x3x3/[3^4]_ShortAttempt12.log
 [farkas-34-1]: https://assets.hypercubing.xyz/solves/3x3x3x3/2025-09-24_computer_assisted_fmc_wr_125stm_andrew_farkas_and_luna_harran.hsc
 [farkas-34-2]: https://assets.hypercubing.xyz/solves/3x3x3x3/2025-09-24_computer_assisted_fmc_wr_122stm_andrew_farkas_and_luna_harran.hsc
+[reilly-34-1]: https://assets.hypercubing.xyz/solves/3x3x3x3/2026-12-25_computer_assisted_fmc_wr_80btm_michael_reilly.hsc
 
 ### History
 
@@ -91,6 +93,25 @@ On 2025-09-24, Hactar and Luna Harran completed a 125 STM solve using [robodoan]
     \[...]
 
     I'd like to thank Luna Harran for her help with teaching me the [grip-theoretic foundations of blockbuilding](/theory/grip-theory/index.md) and with tuning the search parameters.
+
+#### 2026
+
+On 2026-12-25, Michael Reilly completed at 80 BTM solve using an unnamed fully automated solver for 3^4 which uses 4-phase reduction.  The solver was designed by Michael, but implemented by an LLM.  BTM was selected because it better corresponds with the standard method of counting 3^3 cubes in the literature.  It is a 4-phase reduction algorithm using the domino reduction subgroups of 3x3x3x2 and 3x3x2x2, followed by the half turn subgroup, as the reduction steps.  The reduction subgroups were studied from a number of candidates.  Unfortunately, no 3-chain reduction set seems computationally feasible at this time.
+
+The approach is broadly similar to Kociemba's 2-phase reduction algorithm.  The solver uses a number of techniques to find shorter solutions, including accepting longer solutions for previous steps, trying different axes, and even attempting to solve the inverse scramble (determined from the state of the cube, not the scramble itself).  In fact, this solution was actually performed on an inverse scramble and inverted.  Only one scramble was attempted with this algorithm for the purposes of reporting this technique.  The total time taken for this solve was 2185.7s, but that was taken as a reasonably long effort solve.  It is certain that shorter solutions can be found for this solve using this technique given more computer time.
+
+More technical details: every step is a beam search. For the scramble in question, a beam width of 8 million was used. It keeps the most promising positions at each depth (where "promising" dependent on the phase), until it meets a pregenerated table of all positions within 5 or 6 twists of the goal.  For the first two steps "promising" is based on the sum of 72 small learned tables, one for each piece and its neighbors.  These are learned based on random walks from the goal positions.  A second set of tables guesses how each twist changes the sum value of the tables, to guide the beam search.  Other solutions for these two steps were considered, including a small neural network, but these did not perform significantly better than the learned tables.  (This might be a promising path for future research though, especially if it is possible to merge steps using it.)
+
+The last two simply use exact distances for most of the pieces.  There is also a parity condition for the 3rd step that must be considered, because not all positions with colors that seem like they could be solved using only half turns can be. The parity condition does have a neat description, though. Take the 8 edges between the same three axes, and the sets of 4 on one side of the puzzle. Half turns take these to 14 sets in all, called planes here: they are the planes of a 3-dimensional space over GF(2), and half turns act on the 8 edges as its affine group. So a position is in reach if every color is on the right axis and the pieces that make up a plane still do.
+
+```
+puzzle 1: 80 twists, 2185.7s
+  I/O: 21 twists so far, 4928 ways, 458.4s
+  U/D: 40 twists so far, 1383 ways, 633.7s
+  half turns: 61 twists so far, 9714 ways, 535.5s
+  solve: 80 twists so far, 1 ways, 558.1s
+  Solution: DF2 IR2 FO2 LU2 IF2 RF2 BU2 OU2 UF2 RO2 UR2 LU2 BO2 OR2 BU2 RO2 UR2 LF UR2 FO2 DR2 IF2 UF2 BR UF2 DO2 BU2 ROU LF2 OF2 BR LU2 RF2 OU2 BIU DO2 OU2 BIR IB UF IF2 BIU IF BODL IR2 BOR IF UF2 OUR BOU OUR BIDR LU2 FODL ROU BU2 OB FIU IF2 OBR BIU LIU FD IFR FD RO2 DIFR IBR DI LODF ID OF LD FI DOFR OR DOBR OUFL RODF UIFR
+```
 
 ## 2^4
 
