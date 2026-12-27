@@ -24,6 +24,7 @@ hide: [navigation, toc]
     - [How do I learn to solve the 3×3×3×3?](#how-do-i-learn-to-solve-the-3333)
     - [Is it always possible to solve a 1-move scramble in one move?](#is-it-always-possible-to-solve-a-1-move-scramble-in-one-move)
     - [I can't solve a 4-move scramble!](#i-cant-solve-a-4-move-scramble)
+    - [Is it cheating to ...?](#is-it-cheating-to)
     - [What methods exist for the 3×3×3×3?](#what-methods-exist-for-the-3333)
     - [Why not start with physical 4D puzzles?](#why-not-start-with-physical-4d-puzzles)
     - [Why not start with the virtual 2×2×2×2?](#why-not-start-with-the-virtual-2222)
@@ -133,6 +134,30 @@ It is always possible to solve in one twist, but that twist may require multiple
 Neither can we! The purpose of solving partial scrambles is to gain confidence with how single turns work and how to control the software. 1-move scrambles are enough for this; solving 2-move or 3-move or 4-move scrambles is a fun challenge but will not bring you any closer to a full solve.
 
 **If you can confidently solve 1-move scrambles, then you're ready for a full scramble.**
+
+### Is it cheating to ...?
+
+For the leaderboards, see the [leaderboard rules](/leaderboard-rules.md).
+
+If you are solving puzzles for yourself, we can't control what you do or don't allow yourself to do. That said, for your first solve of a new puzzle, we strongly recommend that you _do_ take advantage of:
+
+- Undo/redo and save/load to allow experimenting without losing progress
+- Experimenting on a solved puzzle
+- Algorithms and techniques that you fully understand from other puzzles, such as 3×3×3
+- Using real-life puzzles as visual aids for dimensional analogy
+- [Piece filters](#how-do-i-use-piece-filters-in-hyperspeedcube)
+- Mouse controls or [keybinds](#how-do-i-use-keybinds-in-hyperspeedcube), whichever you find easier
+
+Macros are also fair game, although generally considered not necessary for 3×3×3×3.
+
+If you are stuck and none of the above things help, we recommend:
+
+- Using 3×3×3 algorithms and techniques you know, even if you don't know why they work
+- Learning about commutators (see [Where can I find solving tutorials?](#where-can-i-find-solving-tutorials))
+- Asking for hints the Discord server
+- Reading about [RKT](/techniques/rkt.md) (this is considered by some to be a spoiler; we can help hint at it instead)
+
+We recommend against watching tutorial videos that provide a way to solve the puzzle without understanding why it works. We've consistently found that following a tutorial to solve the puzzle for the first time leads to a limited understanding compared to trying to figure out the puzzle without one. Also, the 3×3×3×3 is a fantastic puzzle and you can only solve it for the first time once!
 
 ### What methods exist for the 3×3×3×3?
 
