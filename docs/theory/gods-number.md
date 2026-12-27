@@ -6,7 +6,9 @@ God's number for 3^3^ took [lots of creative mathematical work and 35 years of C
 
 There are three strategies we can use to estimate it:
 
-1. Setting a **lower bound** using the branching factor of move sequences
+1. Setting a **lower bound** by either
+	1. using the branching factor of move sequences to show that too few positions are reachable in fewer moves
+	2. showing by brute force that no sequence shorter than the bound solves a particular state
 2. Setting an **upper bound** by analyzing the worst-case solution of every stage in a given method
 3. **Estimation** by measuring move counts produced by a near-optimal [solver](/history/computer-assisted.md)
 
@@ -16,28 +18,14 @@ There are three strategies we can use to estimate it:
 
 | Puzzle | Lower Bound | Upper Bound | Estimate |
 | ------ | ----------- | ----------- | -------- |
-| 2^4^   | 15 STM      | 29 STM      | ~20 ±5   |
+| 2^4^   | 17 STM      | 29 STM      | ~17--18  |
 | 3^4^   | 51 STM      | 570 STM     | ~80 ±25  |
 
 ## 2×2×2×2
 
 ### Lower bound
 
-We can compute a lower bound of 15 in the STM by computing a bound on the number of positions reachable by algorithms of a certain length.
-
-??? abstract "Derivation"
-
-	Moves here will be measured using STM. Our focus here is on positions that can be reached by algorithms of a certain length. Note that on the 2^4^, we consider one piece fixed when counting permutations. There are $\sim 3.4 \times 10^{27}$ positions on the 2^4^.
-
-    One position, the solved position, is reachable without making any moves. There are 23 moves on each of the 4 cells that do not affect the fixed piece, so at most 92 one-move positions are reachable by 1 move. For subsequent moves, there are only 69 non-canceling moves since any move on the same axis as the previous move will cancel. Therefore there are at most $92 \times 69^{k-1}$ reachable by exactly $k$ moves (where $k\ge 1$). Let $P_n$ denote the number of positions reachable in $n$ moves or less. Based on the previous analysis,
-
-    \[P_n \le 1+\sum_{k=1}^n 92 \times 69^{k-1} = \frac{23}{17} (69^n-1)+1.\]
-
-    Let $n_G$ be God's number. By definition, $P_{n_G}$ must be equal to the total number of positions. Combining this with the bound on $P_n$, we find
-
-    \[P_{n_G} = 3.4\times 10^{27} \le \frac{23}{17} (69^{n_G}-1)+1,\]
-
-    which implies $n_G \ge 15$.
+We proved a lower bound of 17 in the STM by finding a state that cannot be solved in 16 moves or fewer. If it could, the solution would split into two halves of at most 8 moves each, and an exhaustive search, reduced using symmetry, shows that no such pair of halves exists. The proof and search code are written in Lean. See the [repository](https://github.com/ajtaurence/2x2x2x2-gods-number-stm-17-lower-bound) for more details.
 
 ### Upper bound
 
@@ -45,13 +33,13 @@ We proved an upper bound of 29 in the STM by splitting the solution into two sta
 
 ### Estimate
 
-[Hypersolve](https://github.com/ajtaurence/Hypersolve) typically produces solutions in the range of 20-30 STM. This solver does not produce optimal solutions[^optimal], but based on its results, God's number for 2^4^ is probably not higher than 20-30.
+[Hypersolve](https://github.com/ajtaurence/Hypersolve) typically finds solutions of 17--19 STM in under a minute. These are probably not optimal[^optimal], which suggests that God's number for 2^4^ is probably 17 or 18.
 
 [^optimal]: It does eventually converge on optimal solutions when run for a sufficient amount of time, but this amount of time is impractical for all but the simplest scrambles.
 
 ### Conclusion
 
-God's number for 2^4^ is definitely between 15 and 29 inclusive, and probably around $\sim 20 \pm 5$.
+God's number for 2^4^ is definitely between 17 and 29 inclusive, and probably 17 or 18.
 
 !!! question "Could this be improved?"
 
@@ -65,8 +53,7 @@ God's number for 2^4^ is definitely between 15 and 29 inclusive, and probably ar
 
 	**Lower bound**
 
-	- Enumerate positions up to a small depth and keep one shortest move sequence per position, breaking ties by a fixed ordering. Every short block of a longer sequence chosen the same way must appear in that list, giving a recurrence that upper-bounds how many positions can be reached within a given depth.
-	- Run the same recurrence but keep separate counts for different patterns, such as the positions and orientations of a few selected corners. If a bucket contains more full puzzle states than the number of sequences that can reach it within the tested depth, some state in that bucket must take more moves.
+	- Search for another state believed to be farther than 17 moves from solved and prove it. Symmetric states reduce the amount of search required to prove the bound but the actual farthest states are not guaranteed to have symmetry.
 
 ## 3×3×3×3
 
