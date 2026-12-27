@@ -38,7 +38,7 @@ title: Welcome
 
 </div>
 
-<a href="/puzzles/3x3x3x3"><img src="https://assets.hypercubing.xyz/img/virt/mc4d_3x3x3x3.png" alt="3&times;3&times;3&times;3 in Magic Cube 4D" width="150" align="right"></a>
+<a href="/puzzles/4d-plus/3x3x3x3"><img src="https://assets.hypercubing.xyz/img/virt/mc4d_3x3x3x3.png" alt="3&times;3&times;3&times;3 in Magic Cube 4D" width="150" align="right"></a>
 
 Hypercubing is the hobby of solving twisty puzzles (such as the Rubik's cube) in [higher dimensions](https://en.wikipedia.org/wiki/N-dimensional_sequential_move_puzzle). The ways that twisty puzzles move are mathematically well defined, and can be generalized to higher spatial dimensions. These puzzles can then be visualized and simulated using [computer software](/software/index.md).
 

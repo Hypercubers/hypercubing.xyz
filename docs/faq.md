@@ -398,7 +398,7 @@ Square-1 is fundamentally a bandaged dodecagonal prism. There are so many ways t
 
 ### 4D Skewb
 
-There's so many ways to generalize a skewb to 4D that we have a [whole page full of them](/puzzles/4d-skewb.md)!
+There's so many ways to generalize a skewb to 4D that we have a [whole page full of them](/puzzles/4d-plus/4d-skewb.md)!
 
 ### 8-dimensional and higher
 

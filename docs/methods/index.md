@@ -14,12 +14,12 @@ While you can use virtual 2^4^ methods on the physical 2^4^, it isn't recommende
 - [P4L (PBLBC)](/methods/2x2x2x2-physical/p4l.md)
 - [GRCL Method](/methods/2x2x2x2-physical/grcl.md)
 
-## [2×2×2×2](/puzzles/2x2x2x2.md)
+## [2×2×2×2](/puzzles/4d-plus/2x2x2x2.md)
 
 - [4Tega](/methods/2x2x2x2/4tega.md)
 - [Cell By Cell](/methods/2x2x2x2/cell-by-cell.md)
 
-## [3×3×3×3](/puzzles/3x3x3x3.md)
+## [3×3×3×3](/puzzles/4d-plus/3x3x3x3.md)
 
 - [CFOP](/methods/3x3x3x3/cfop.md)
 - [3-Block](/methods/3x3x3x3/3block.md)

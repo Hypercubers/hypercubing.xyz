@@ -29,7 +29,7 @@ In late 2021, some speculation began as to if you could expand the physical 2^4^
 
 [Physical puzzles page](/puzzles/physical/index.md)
 
-- **2013-2015:** Brainstorming ideas to make the [2×2×2×2](/puzzles/2x2x2x2.md) in 3D space
+- **2013-2015:** Brainstorming ideas to make the [2×2×2×2](/puzzles/4d-plus/2x2x2x2.md) in 3D space
 - **2017 Feb 08:** First puzzle made with magnetic dice mechanism
 - **2017 Apr 26:** 2nd 2^4^ made using 3D printing from Shapeways
 - **2022 Feb 03:** Grant finishes the [2×2×2×3](/puzzles/physical/2x2x2x3.md)

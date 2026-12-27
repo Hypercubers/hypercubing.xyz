@@ -127,7 +127,7 @@ We could say that the FT pentagonal prism is the _rotational subpuzzle_ of produ
 
 ### Option 1: Pick a different grip group
 
-We could define the **rotational subpuzzle** of a puzzle as the puzzle with only the orientation-preserving elements of the grip group, and everything else the same. This works for our pentagonal prism example; however, it does not work for puzzles such as the [Hemimegaminx](/puzzles/hemimegaminx.md) and [Klein Bottle Rubik](https://www.youtube.com/watch?v=DvZnh7-nslo), which are constructed in non-orientable spaces. The grip group for each of those puzzles has no subgroup we can choose that will contain only rotational twists.
+We could define the **rotational subpuzzle** of a puzzle as the puzzle with only the orientation-preserving elements of the grip group, and everything else the same. This works for our pentagonal prism example; however, it does not work for puzzles such as the [Hemimegaminx](/puzzles/tilings/hemimegaminx.md) and [Klein Bottle Rubik](https://www.youtube.com/watch?v=DvZnh7-nslo), which are constructed in non-orientable spaces. The grip group for each of those puzzles has no subgroup we can choose that will contain only rotational twists.
 
 ### Option 2: Add a twist subset
 
